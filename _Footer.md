@@ -1,1 +1,1 @@
-![epitheca.fr](https://epitheca.fr/images/logo_sanstitre.png)
+![epitheca](https://epitheca.fr/images/bandeau_mail.png)
