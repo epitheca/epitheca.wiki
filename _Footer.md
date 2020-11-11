@@ -1,1 +1,1 @@
-![epitheca](https://epitheca.fr/images/bandeau_mail.png)
+![epitheca](https://epitheca.fr/images/bandeau_git.png)
