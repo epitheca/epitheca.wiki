@@ -1,6 +1,6 @@
-#Sommaire
-1. [Se créer un compte](#Se créer un compte)
-# Se créer un compte
+# Sommaire
+1. [Se créer un compte](#creation-compte)
+# Se créer un compte <a name="creation-compte"></a>
 ## De quoi avez-vous besoin ?  
 Vous devez disposer d'une adresse mail et y avoir accès.  
 Rendez-vous sur la page d’accueil ([epitheca.fr](https://epitheca.fr) par exemple) et cliquez sur "Créer un nouveau compte"  
