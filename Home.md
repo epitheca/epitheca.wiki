@@ -12,6 +12,6 @@ Télécharger les fichiers depuis GitHub et les téléverser sur votre serveur �
 ## Installer la base de données
 Le fichier **epitheca_bd.sql** vous permet d'installer la base de données.
 ## Créer votre utilisateur
-Dans la table **observateurs** ajouter un utilisateur en criptant votre mot de passe via MD5.
+Dans la table **observateurs** ajouter un utilisateur en cryptant votre mot de passe via MD5.
 
 
